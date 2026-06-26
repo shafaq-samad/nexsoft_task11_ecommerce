@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ord_ek6o3bo1b",
+    "userId": "user_nughp98wk",
+    "userEmail": "ahad28723@gmail.com",
+    "items": [
+      {
+        "productId": "prod_3",
+        "product": {
+          "id": "prod_3",
+          "name": "Meridian Waterproof Backpack",
+          "description": "An urban minimalist backpack engineered from high-density ballistic nylon. Fits up to a 16-inch laptop with dedicated waterproof compartments, padded straps, and a concealed security pocket.",
+          "price": 85,
+          "stock": 18,
+          "category": "Accessories",
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=600",
+          "createdAt": "2026-06-25T20:02:52.211Z"
+        },
+        "quantity": 2
+      }
+    ],
+    "totalPrice": 170,
+    "paymentStatus": "pending",
+    "shippingAddress": {
+      "name": "Shafaq Abdul Samad",
+      "email": "ahad28723@gmail.com",
+      "address": "fb area block 3",
+      "city": "karachi",
+      "postalCode": "75950",
+      "country": "United States"
+    },
+    "createdAt": "2026-06-26T17:39:48.070Z"
+  },
+  {
+    "id": "ord_qzsn47k0k",
+    "userId": "user_nughp98wk",
+    "userEmail": "ahad28723@gmail.com",
+    "items": [
+      {
+        "productId": "prod_3",
+        "product": {
+          "id": "prod_3",
+          "name": "Meridian Waterproof Backpack",
+          "description": "An urban minimalist backpack engineered from high-density ballistic nylon. Fits up to a 16-inch laptop with dedicated waterproof compartments, padded straps, and a concealed security pocket.",
+          "price": 85,
+          "stock": 16,
+          "category": "Accessories",
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=600",
+          "createdAt": "2026-06-25T20:02:52.211Z"
+        },
+        "quantity": 2
+      }
+    ],
+    "totalPrice": 170,
+    "paymentStatus": "pending",
+    "shippingAddress": {
+      "name": "Shafaq Abdul Samad",
+      "email": "ahad28723@gmail.com",
+      "address": "fb area block 3",
+      "city": "karachi",
+      "postalCode": "75950",
+      "country": "United States"
+    },
+    "createdAt": "2026-06-26T17:40:10.164Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user_admin_1",
+    "email": "admin@example.com",
+    "name": "Alex Admin",
+    "role": "admin",
+    "passwordHash": "$2b$10$1oTVtnjIVELS4LiH79l4L.v66Af27owtwAPN38xZRkh.d09D47X4q",
+    "createdAt": "2026-06-25T20:02:52.209Z"
+  },
+  {
+    "id": "user_customer_1",
+    "email": "customer@example.com",
+    "name": "Jane Customer",
+    "role": "customer",
+    "passwordHash": "$2b$10$f3RyY74auw2qcNuqrOQVTO7PKWIjyhjD8G9EiGwGlz5nG3joKHt7e",
+    "createdAt": "2026-06-25T20:02:52.210Z"
+  },
+  {
+    "id": "user_nughp98wk",
+    "email": "ahad28723@gmail.com",
+    "name": "shafaq",
+    "role": "customer",
+    "passwordHash": "$2b$10$Y9cLKIvqaFvFbu5DCMKd4eNsTERaTeF7e8.Ywh7Wv0MA68QviQV7K",
+    "createdAt": "2026-06-26T17:39:33.057Z"
+  }
+]

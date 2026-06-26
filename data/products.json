@@ -1,0 +1,62 @@
+[
+  {
+    "id": "prod_1",
+    "name": "Vanguard Chronograph Watch",
+    "description": "Meticulously crafted timepiece featuring an elegant stainless steel chassis, durable sapphire crystal protection, and a genuine Italian leather strap. Designed for the modern professional.",
+    "price": 249,
+    "stock": 12,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=600",
+    "createdAt": "2026-06-25T20:02:52.211Z"
+  },
+  {
+    "id": "prod_2",
+    "name": "AcousticPro ANC Headphones",
+    "description": "Immersive sound quality combined with industry-leading active noise cancellation. Features plush memory foam earcups, crystal-clear beamforming microphone array, and up to 40 hours of continuous playback.",
+    "price": 189.99,
+    "stock": 25,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600",
+    "createdAt": "2026-06-25T20:02:52.211Z"
+  },
+  {
+    "id": "prod_3",
+    "name": "Meridian Waterproof Backpack",
+    "description": "An urban minimalist backpack engineered from high-density ballistic nylon. Fits up to a 16-inch laptop with dedicated waterproof compartments, padded straps, and a concealed security pocket.",
+    "price": 85,
+    "stock": 14,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=600",
+    "createdAt": "2026-06-25T20:02:52.211Z"
+  },
+  {
+    "id": "prod_4",
+    "name": "EcoWeave Knit Sneakers",
+    "description": "Ultra-lightweight, high-breathability sneakers crafted from 100% recycled marine fibers. Outfitted with responsive bio-foam cushioning for maximum shock absorption and effortless, style-conscious comfort.",
+    "price": 110,
+    "stock": 15,
+    "category": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=600",
+    "createdAt": "2026-06-25T20:02:52.211Z"
+  },
+  {
+    "id": "prod_5",
+    "name": "Luxe Merino Wool Sweater",
+    "description": "Spun from pure, extra-fine Australian Merino wool. Delivers exceptional lightweight warmth, unparalleled natural breathability, and a modern tailored fit that layers perfectly.",
+    "price": 125,
+    "stock": 8,
+    "category": "Apparel",
+    "image": "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?auto=format&fit=crop&q=80&w=600",
+    "createdAt": "2026-06-25T20:02:52.211Z"
+  },
+  {
+    "id": "prod_6",
+    "name": "Titanium Qi Wireless Charger",
+    "description": "Premium Qi-certified fast-charging station milled from a single block of aerospace-grade titanium and finished with a soft-touch matte surface. Safe, beautiful, and supports up to 15W wireless output.",
+    "price": 49.99,
+    "stock": 30,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1622445262465-2481c4574875?auto=format&fit=crop&q=80&w=600",
+    "createdAt": "2026-06-25T20:02:52.211Z"
+  }
+]
